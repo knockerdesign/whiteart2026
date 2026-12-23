@@ -95,10 +95,16 @@
     transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 
     &:hover,
-    &:focus-visible {
+    &:focus-visible,
+    &.is-active:hover,
+    &.is-active:focus-visible {
         background-color: var.$nav-active-bg;
         border-color: var.$nav-active-bg;
         color: var.$white;
         font-weight: font.$font-md;
+    }
+
+    &.is-active {
+        background-color: var.$col-grey-10;
     }
 }

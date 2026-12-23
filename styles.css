@@ -621,11 +621,14 @@ a.forSaleLink:hover {
   background-color: #fff;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
-.jump-menu-link:hover, .jump-menu-link:focus-visible {
+.jump-menu-link:hover, .jump-menu-link:focus-visible, .jump-menu-link.is-active:hover, .jump-menu-link.is-active:focus-visible {
   background-color: #0090C9;
   border-color: #0090C9;
   color: #fff;
   font-weight: 500;
+}
+.jump-menu-link.is-active {
+  background-color: #e0e0e0;
 }
 
 .hero {
